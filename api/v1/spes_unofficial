@@ -1,12 +1,19 @@
 {
-    "response": [
-        {
-            "incremental": "1795688197",
-            "url": "https://github.com/skajmer/e-os-spes/releases/download/4.5.1/e-4.6-a16-20261125-UNOFFICIAL-spes.zip",
-            "channel": "unofficial",
-            "filename": "e-4.6-a16-20261125-UNOFFICIAL-spes.zip",
-            "version": "4.6.1",
-            "size": 1274520908
-        }
-    ]
+  "response": [
+    {
+      "incremental": "1795688197",
+      "url": "https://github.com/skajmer/e-os-spes/releases/download/4.5.1/e-4.6-a16-20261125-UNOFFICIAL-spes.zip",
+      "channel": "unofficial",
+      "filename": "e-4.6-a16-20261125-UNOFFICIAL-spes.zip",
+      "version": "4.6",
+      "size": 1972404706,
+      "api_level": "36",
+      "timestamp": "1795688197",
+      "md5sum": "12fbf3e5c7ee0c4f98162d28e5c2b5b6",
+      "romtype": "unofficial",
+      "display_version": "4.6-a16-20261118715836-UNOFFICIAL-spes",
+      "android_version": "16",
+      "id": "cc2cab405e8b993354508e2e32c280b91895fb9c52c7867bb7bd868bbe73d8f0"
+    }
+  ]
 }
