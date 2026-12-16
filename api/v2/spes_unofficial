@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": to-be-filled-in,
+    "files": [
+      {
+        "filename": "ota-package.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37,
+        "sha256": "to-be-filled-in",
+        "size": to-be-filled-in,
+        "url": "https://github.com/skajmer/e-os-spes/releases/download/4.6/e-4.6-a17-2026121X-UNOFFICIAL-spes.zip"
+      }
+    ],
+    "type": "unofficial",
+    "version": "4.6"
+  }
+]
