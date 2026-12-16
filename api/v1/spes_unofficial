@@ -13,7 +13,9 @@
       "romtype": "unofficial",
       "display_version": "4.6-a16-20261118715836-UNOFFICIAL-spes",
       "android_version": "16",
-      "id": "cc2cab405e8b993354508e2e32c280b91895fb9c52c7867bb7bd868bbe73d8f0"
+      "id": "cc2cab405e8b993354508e2e32c280b91895fb9c52c7867bb7bd868bbe73d8f0",
+      "changes": "",
+      "pre_version": ""
     }
   ]
 }
